@@ -1,7 +1,7 @@
 -- ============================================================================
 -- INITIAL LOAD: VENDOR_OPEN_ITEMS
 -- Bronze (BSIK) to Silver (VENDOR_OPEN_ITEMS) transformation (Full table load)
--- Generated: 2026-07-21 11:19:33
+-- Generated: 2026-07-21 21:01:22
 -- ============================================================================
 
 -- Step 1: Truncate target Silver table
